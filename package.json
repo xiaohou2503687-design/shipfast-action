@@ -1,0 +1,15 @@
+{
+  "name": "shipfast-action",
+  "version": "1.0.0",
+  "description": "ShipFast GitHub Action — Deploy any project to production with one command",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "ncc build dist/index.js -o dist"
+  },
+  "keywords": ["deploy", "vercel", "netlify", "shipfast", "github-action", "devops"],
+  "author": "xiaohou2503687-design",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.0"
+  }
+}

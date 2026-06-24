@@ -1,0 +1,30 @@
+name: "ShipFast Deploy"
+description: "Deploy any project to production with one command"
+author: "xiaohou2503687-design"
+branding:
+  icon: "zap"
+  color: "purple"
+inputs:
+  platform:
+    description: "Deployment target (vercel, netlify, railway, cloudflare, render, fly)"
+    required: false
+    default: "vercel"
+  project-dir:
+    description: "Project directory to deploy"
+    required: false
+    default: "."
+  build-command:
+    description: "Build command before deploy"
+    required: false
+    default: ""
+  env-file:
+    description: "Path to .env file for environment variables"
+    required: false
+    default: ""
+  auto-confirm:
+    description: "Skip confirmation prompts"
+    required: false
+    default: "true"
+runs:
+  using: "node20"
+  main: "dist/index.js"
